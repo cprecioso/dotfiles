@@ -135,10 +135,13 @@ brew_packages:
       - iina
       - minizincide
       - moneymoney
+      - pictogram
       - sf-symbols
       - steam
       - xcodes-app
     mas:
+      "Byword": 420212497
+      "Deliveries": 290986013
       "Shazam": 897118787
       "SponsorBlock": 1573461917
       "Steam Link": 1246969117
