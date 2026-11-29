@@ -15,5 +15,5 @@ function ghosttyapp() {
 }
 
 function rexapp() {
-  open -a "Rex Beta" "$1"
+  open -a Rex "$1"
 }
