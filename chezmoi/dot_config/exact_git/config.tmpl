@@ -47,22 +47,15 @@
 	allowedSignersFile = {{.chezmoi.config.destDir}}/.config/git/allowed_signers
 
 ### CREDENTIALS ###
+[credential]
+	helper =
+	helper = /usr/local/share/gcm-core/git-credential-manager
 [credential "https://github.com"]
 	helper =
 	helper = !/opt/homebrew/bin/gh auth git-credential
 [credential "https://gist.github.com"]
 	helper =
 	helper = !/opt/homebrew/bin/gh auth git-credential
-[credential "https://api.github.com"]
-	provider = github
-[credential "https://gitlab.com"]
-	helper =
-	helper = /usr/local/share/gcm-core/git-credential-manager
-[credential]
-	helper =
-	helper = /usr/local/share/gcm-core/git-credential-manager
-[credential "https://dev.azure.com"]
-	useHttpPath = true
 
 ### GITBUTLER ###
 [gitbutler]
